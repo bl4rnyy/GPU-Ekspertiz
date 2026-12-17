@@ -24,7 +24,7 @@
 
 **Testler kartı tam yükte çalıştırır.** Program, sıcaklık sınırı aşılırsa veya sıcaklık okunamazsa yükü kesecek şekilde yazıldı, ancak sınırda durma gerçek donanımda henüz denenmedi. Test sırasında bilgisayarın başında kalın.
 
-Programın dijital imzası yoktur, bu yüzden Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyayı yalnız bu sayfadan indirin. 1.0 denemesinin SHA-256 özeti:
+Programın dijital imzası yoktur, bu yüzden Windows "bilinmeyen yayıncı" uyarısı gösterebilir. Dosyayı yalnız bu sayfadan indirin. 17 Aralık 2026'da VirusTotal'da 69 antivirüsün hiçbiri uyarı vermedi: [tarama sonucu](https://www.virustotal.com/gui/file/92c024f97ae4796dd76b8f50573ff63cd8a8f6ccb41712e268d7d88981176185). 0.1 sürümündeki `GpuEkspertiz.exe` dosyasının SHA-256 özeti:
 
 ```text
 92C024F97AE4796DD76B8F50573FF63CD8A8F6CCB41712E268D7D88981176185
